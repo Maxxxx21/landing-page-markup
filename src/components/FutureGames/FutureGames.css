@@ -1,0 +1,85 @@
+.section-games { 
+    margin: 120px 121.07px 120px 122px;
+    
+}
+
+.h2-block { 
+    font-weight: 900;
+    font-size: 80px;
+    line-height: 80px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 1);
+    padding-bottom: 60px;
+}
+
+.game-1-img, .game-2-img, .game-3-img, .game-4-img, .game-5-img{ 
+    width: 544px;
+    height: 602px;
+    display: block;
+    object-fit: cover;
+}
+
+.game-cards { 
+    display: flex;
+    flex-direction: row;
+
+}
+
+.game-cards-line-1-ul, .game-cards-line-2-ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+
+
+}
+
+.game-1, .game-2, .game-3, .game-4, .game-5 { 
+    display: block;
+    overflow: hidden;
+    width: 544px;
+    height: 602px;
+}
+
+.game-1-a, .game-2-a, .game-3-a, .game-4-a, .game-5-a { 
+    display: block;
+}
+
+.card-6 { 
+    width: 544px;
+    height: 602px;
+    background: radial-gradient(96.62% 96.62% at 0% 3.38%, #F33F7F 0%, rgba(90, 31, 51, 0) 100%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+    padding: 187px 90.93px 329.72px 91px;
+}
+
+.text-container { 
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 45px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+    color: rgba(255, 237, 237, 1);
+    display: flex;
+    flex-direction: column;
+    justify-self: space-between;
+    gap: 60px;
+    align-items: center;
+    width: 373px;
+
+}
+
+.btn-summon-us { 
+    width: 272px;
+    height: 82px;
+    border-radius: 8px;
+    background-color: rgba(255, 79, 139, 1);
+    padding: 12px 32px 12px 32px;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    
+}

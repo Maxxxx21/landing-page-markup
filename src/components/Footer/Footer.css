@@ -1,0 +1,105 @@
+.footer-section {
+    width: 1920px;
+    padding: 80px 120px; 
+    background-color: rgba(73, 32, 53, 1);
+    margin-top: 149.92px;
+}
+
+.container-full { 
+    display: flex;
+    flex-direction: row;
+    gap: 424px;
+}
+
+.column-1, .column-2, .column-3 {
+    list-style: none;
+}
+
+.column-2 a, .column-3 a { 
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.column-2, .column-3 { 
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.li-container { 
+    display:flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.h1-column-2 { 
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: rgba(255, 237, 237, 1);
+
+
+}
+
+.logo-column-1 { 
+    margin-bottom: 28px;
+
+}
+
+.logo-18 { 
+    margin-bottom: 24px;
+}
+
+.p-column-1-warning { 
+    margin-bottom: 24px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 0.6);
+    width: 203px;
+
+}
+
+.p-text-mail { 
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    color: rgba(255, 237, 237, 1);
+    width: 256px;
+}
+
+.mail { 
+    margin-bottom: 24px;
+}
+
+.logo-soc-medias { 
+    margin-bottom: 52px;
+}
+
+.linkedIn { 
+    margin-right: 24px;
+}
+
+.p-text-last { 
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.last {
+    height: 36px;
+    border-top: 1px solid rgba(255, 255, 255, 0.6);
+    padding-top: 20px;
+    margin-top: 90px;
+}

@@ -1,0 +1,10 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body { 
+    background-color: rgba(26, 10, 18, 1);
+    font-family: 'Inter';
+}

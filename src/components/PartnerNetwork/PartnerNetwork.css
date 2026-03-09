@@ -1,0 +1,92 @@
+.section-info { 
+    margin-top: 120px; 
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.h2-section-info { 
+    font-weight: 900;
+    font-size: 80px;
+    line-height: 80px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 1);
+
+}
+
+.line-1, .line-2, .line-3 { 
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+
+}
+
+.logo-1-li, .logo-2-li, .logo-3-li, .logo-4-li, .logo-5-li, .logo-7-li, .logo-8-li { 
+    width: 200px;
+    height: 80px;
+    background: radial-gradient(125.37% 125.82% at -4.41% -4.61%, rgba(243, 63, 127, 0.59) 0%, rgba(90, 31, 51, 0) 100%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+    border-radius: 8px;
+}
+
+.logo-3-li, .logo-7-li { 
+    padding: 25.2px 32.92px;
+}
+
+.logo-1-li {
+    width: 150px;
+    padding-top: 25.2px;
+    padding-right: 32.92px;
+    padding-bottom: 25.2px;
+}
+
+.logo-2-li { 
+    padding: 20px 35.12px 20.57px 35px;
+}
+
+.logo-2-img { 
+    width: 129.88232421875px;
+    height: 39.43px;
+}
+
+.logo-4-img { 
+    width: 129.88px;
+    height: 32.47px;
+}
+
+.logo-4-li{ 
+    padding: 24px 35.12px 23.53px 35px;
+}
+
+.logo-5-img, .logo-8-img { 
+    width:129.88px;
+    height: 25.51px;
+}
+
+.logo-5-li, .logo-8-li { 
+    padding: 27.52px 37.29px 27.52px 28.59px;
+}
+
+.logo-6-li  { 
+    width: 200px;
+    height: 80px;
+    padding: 21.72px 32.94px;
+    background: radial-gradient(125.37% 125.82% at -4.41% -4.61%, rgba(243, 63, 127, 0.59) 0%, rgba(90, 31, 51, 0) 100%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+}
+
+.line-2-logo-1-li { 
+    padding: 25.2px 32.92px;
+    background: radial-gradient(125.37% 125.82% at -4.41% -4.61%, rgba(243, 63, 127, 0.59) 0%, rgba(90, 31, 51, 0) 100%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+    margin-left: 117px;
+    border-radius: 8px;
+}
+
+.line-3-logo-1-li { 
+    border-radius: 8px;
+    width: 100px; 
+    background: radial-gradient(125.37% 125.82% at -4.41% -4.61%, rgba(243, 63, 127, 0.59) 0%, rgba(90, 31, 51, 0) 100%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+    padding-top: 25.2px;
+    padding-right: 32.92px;
+    padding-bottom: 25.2px;
+}

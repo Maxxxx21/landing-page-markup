@@ -1,0 +1,49 @@
+.section-last-banner { 
+    width: 1681.4991455078125px;
+    height: 546.0744018554688px;
+    margin-left: 121px;
+    margin-right: 117.5px;
+    background: radial-gradient(96.62% 96.62% at 0% 3.38%, #F33F7F 0%, rgba(90, 31, 51, 0) 100%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+    margin-top: 120px;
+}
+
+.h2-container-last-banner { 
+    font-weight: 900;
+    font-size: 80px;
+    line-height: 80px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 1);
+}
+
+.p-container { 
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+    max-width: 1050px;
+}
+
+.container { 
+    /* width: 1159px; */
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 108px 262.5px 166.07px 260px;
+    align-items: center;
+}
+
+.btn-dominate { 
+    width: 272px;
+    height: 82px;
+    padding: 12px 32px;
+    background-color: rgba(255, 79, 139, 1);
+    color: rgba(255, 255, 255, 1);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    border-radius: 8px;
+}

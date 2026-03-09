@@ -1,0 +1,74 @@
+.hero-banner {
+    display: flex;
+    justify-content: center;
+    padding-top: 120px;
+    padding-bottom: 120px;
+    width: 100%;
+
+}
+
+.banner-background { 
+    width: 1681.954833984375px;
+    height: 706.691162109375px;;
+    position: relative;
+    border-radius: 8px;
+    background: radial-gradient(70.71% 70.71% at 50% 50%, #F33F7F 0%, rgba(90, 31, 51, 0) 100%);
+    backdrop-filter: blur(30px);
+    display: flex;
+    align-items: center;
+    
+}
+
+.content-frame {
+    display: flex;
+    flex-direction: column;
+    gap: 40px; 
+    width: 988px;   
+    padding-left: 136px;
+}
+
+.title-group { 
+    width: 695px;
+    margin: 0;
+}
+.title-group h2 { 
+    font-family: "Inter", sans-serif; 
+    font-weight: 900;
+    font-size: 80px;
+    line-height: 80px;
+    margin: 0;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    
+}
+
+.description-text {
+    width: 970px;   
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 32px;
+    color: rgba(255, 237, 237, 1);
+    
+}
+
+.action-btn {
+    width: 272px;
+    height: 82px;
+    background-color: rgba(255, 79, 139, 1);
+    border-radius: 8px;
+    border: none;
+    color: #FFFFFF;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 16px;
+    vertical-align: middle;
+    cursor: pointer;
+    
+    /* Padding из макета */
+    padding: 12px 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

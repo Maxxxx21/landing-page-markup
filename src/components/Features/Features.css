@@ -1,0 +1,143 @@
+.features-section {
+    margin-top: 60px;
+    margin-left: 123px;
+    margin-right: 123px;
+    margin-top: 120px; 
+
+    display: flex;
+    flex-direction: row;
+    gap: 14px; 
+    height: 336px;
+
+}
+
+.square-1 { 
+    width: 408px;
+    /* height: 336px; */
+    background: radial-gradient(125.37% 125.82% at -4.41% -4.61%, rgba(243, 63, 127, 0.59) 0%, rgba(90, 31, 51, 0) 100%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+    border-radius: 8px;
+    padding: 40px;
+    
+}
+
+
+
+.square-1-text-container { 
+    display: flex;
+    gap: 40px;
+    /* padding: 126px 51px 40px 43px; */
+    padding-top: 126px;
+    padding-right: 11px;
+    padding-left: 3px;
+    flex-grow: 1;
+    flex-direction: column;
+    
+    
+}
+
+.h2-square-1 { 
+    margin: 0;
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 42px;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+    
+    
+
+}
+
+.p-square-1 { 
+    margin: 0;
+    width: 100%;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: rgba(255, 237, 237, 1);
+}
+
+.square-2, .square-3, .square-4  { 
+    background: radial-gradient(125.37% 125.82% at -4.41% -4.61%, rgba(243, 63, 127, 0.59) 0%, rgba(90, 31, 51, 0) 100%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+    border-radius: 8px;
+    width: 408px;
+    /* height: 336px; */
+}
+
+.square-2 { 
+    padding: 40px;
+}
+
+.square-2-text-container { 
+    display: flex;
+    gap: 40px;
+    /* padding: 184px 75px 40px 40px; */
+    padding-top: 144px;
+    padding-right: 35px;
+
+    flex-grow: 1;
+    flex-direction: column;
+    
+    
+}
+
+.h2-square-2, .h2-square-3{ 
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+
+}
+
+.p-square-2, .p-square-3 { 
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: rgba(255, 237, 237, 1);
+}
+
+.square-3 { 
+    padding: 40px;
+}
+
+.square-3-text-container { 
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 128px;
+    padding-right: 28px;
+
+}
+
+.square-4 { 
+    padding: 40px; 
+}
+
+.h2-square-4 {
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 42px;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+}
+
+.p-square-4 { 
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: rgba(255, 237, 237, 1);
+}
+
+.square-4-text-container { 
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 85px;
+    padding-right: 44px;
+}
+
+
+
